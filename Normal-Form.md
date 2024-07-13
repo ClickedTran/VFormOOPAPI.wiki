@@ -1,1 +1,48 @@
-According to the introduction at #home, this is the first menu type of the three, and is also the easiest menu to make
+According to the introduction at [HOME](https://github.com/ClickedTran/VFormOOPAPI/wiki), this is the first menu type of the three, and is also the easiest menu to make
+
+Its implementation steps will be as follows:
+### Code:
+```php
+use pocketmine\player\Player;
+
+use venndev\vformoopapi\Form;
+use venndev\vformoopapi\attributes\VForm;
+use venndev\vformoopapi\attributes\normal\VButton;
+use vennvdev\vformoopapi\utils\TypeForm;
+
+#[VForm(
+  title: "Your Menu Title",
+  type: TypeForm::NORMAL_FORM,
+  content: "Your Menu Content"
+)]
+final class YourClass extends Form{
+  
+  public function __construct(Player $player){
+   parent::__construct($player);
+  }
+
+  #[VButton(
+    text: "Your Text", //Button1
+    image: "Your Path"    
+  )]
+  public function YourTextFunction(Player $player, mixed $data) : void{
+   $player->sendMessage("You have pressed button 1");
+  }
+
+  #[VButton(
+    text: "Your Text" //button2
+  )]
+  public function YourFunction(Player $player, mixed $data) : void{
+   $player->sendMessage("You pressed button 2!");
+  }
+  
+  public function onClose(Player $player) : void{
+    $player->sendMessage("You have closed the menu");
+  }
+}
+```
+## Explain
+- A: Why put `#[VForm()]` and `#[VButton()]` outside the function?
+- B: I don't know (⁠＾⁠3⁠＾⁠♪
+---
+- A: 
