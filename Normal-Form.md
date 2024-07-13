@@ -1,7 +1,7 @@
 According to the introduction at [HOME](https://github.com/ClickedTran/VFormOOPAPI/wiki), this is the first menu type of the three, and is also the easiest menu to make
 
 Its implementation steps will be as follows:
-### Code:
+### Example Code:
 ```php
 use pocketmine\player\Player;
 
@@ -41,8 +41,15 @@ final class YourClass extends Form{
   }
 }
 ```
+- NOTE: 
+>- You need to do something like `Example Code` for the menu to work
+>- `#[VButton()]` => `Create Button for menu`
+>- `#[VForm()]` => `Create new menu`
+
 ## Explain
 - A: Why put `#[VForm()]` and `#[VButton()]` outside the function?
 - B: I don't know (⁠＾⁠3⁠＾⁠♪
 ---
-- A: 
+- A: Can I edit the name of the `onClose` function?
+- B: Are not! If you edit it, then when you press X on the menu, it will not show what is coded in the function
+---
