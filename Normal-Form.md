@@ -30,10 +30,18 @@ final class YourClass extends Form{
   }
 
   #[VButton(
-    text: "Your Text" //button2
+    text: "Your Text 2" //button2
   )]
   public function YourFunction(Player $player, mixed $data) : void{
-   $player->sendMessage("You pressed button 2!");
+   $player->sendMessage("You pressed button 2");
+  }
+  
+  #[VButton(
+    text: "Your Text 3", //button3
+    label: "This is button 3's label"
+  )]
+  public function YourFunction(Player $player, mixed $data) : void{
+   $player->sendMessage("You pressed button 3");
   }
   
   public function onClose(Player $player) : void{
@@ -45,6 +53,8 @@ final class YourClass extends Form{
 >- You need to do something like `Example Code` for the menu to work
 >- `#[VButton()]` => `Create Button for menu`
 >- `#[VForm()]` => `Create new menu`
+>- `image` => `Add your image for button`
+>- `label` => `Add label for button`
 
 ### Explain
 - A: Why put `#[VForm()]` and `#[VButton()]` outside the function?
