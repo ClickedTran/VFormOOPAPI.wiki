@@ -58,7 +58,7 @@ final class YourClass extends Form{
 
 ### Explain
 - A: Why put `#[VForm()]` and `#[VButton()]` outside the function?
-- B: I don't know (⁠＾⁠3⁠＾⁠♪
+- B: Because when you leave it like that, it will detail more things, or you can add content for a smoother look
 ---
 - A: Can I edit the name of the `onClose` function?
 - B: Are not! If you edit it, then when you press X on the menu, it will not show what is coded in the function
