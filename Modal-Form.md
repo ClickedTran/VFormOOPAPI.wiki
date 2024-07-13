@@ -1,0 +1,47 @@
+According to the introduction at [HOME](https://github.com/ClickedTran/VFormOOPAPI/wiki), this is the first menu type of the three, and is also the easiest menu to make but unlike `NORMAL_FORM`, `MODAL_FORM` only has 2 functions, Besides that, the code has not changed at all
+
+You can refer to here:
+### Example Code:
+```php
+use pocketmine\player\Player;
+
+use venndev\vformoopapi\Form;
+use venndev\vformoopapi\attributes\VForm;
+use venndev\vformoopapi\attributes\modal\VButton;
+use vennvdev\vformoopapi\utils\TypeForm;
+
+#[VForm(
+  title: "Your Menu Title",
+  type: TypeForm::MODAL_FORM,
+  content: "Your Menu Content"
+)]
+final class YourClass extends Form{
+  
+  public function __construct(Player $player){
+   parent::__construct($player);
+  }
+
+  #[VButton(
+    text: "Your Text", //Button1
+    image: "Your Path"    
+  )]
+  public function YourTextFunction(Player $player, mixed $data) : void{
+   $player->sendMessage("You have pressed button 1");
+  }
+
+  #[VButton(
+    text: "Your Text" //Button2
+  )]
+  public function YourFunction(Player $player, mixed $data) : void{
+   $player->sendMessage("You pressed button 2!");
+  }
+  
+  public function onClose(Player $player) : void{
+    $player->sendMessage("You have closed the menu");
+  }
+}
+```
+- NOTE: 
+>- You need to do something like `Example Code` for the menu to work
+>- `#[VButton()]` => `Create button for menu`
+>- `#[VForm()]` => `Create new menu`
