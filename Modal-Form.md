@@ -1,4 +1,4 @@
-According to the introduction at [HOME](https://github.com/ClickedTran/VFormOOPAPI/wiki), this is the first menu type of the three, and is also the easiest menu to make but unlike `NORMAL_FORM`, `MODAL_FORM` only has 2 functions (`image` is not supported), Besides that, the code has not changed at all
+According to the introduction at [HOME](https://github.com/ClickedTran/VFormOOPAPI/wiki), this is the second menu type of the three, and is also the easiest menu to make but unlike `NORMAL_FORM`, `MODAL_FORM` only has 2 functions (`image` is not supported), Besides that, the code has not changed at all
 
 You can refer to here:
 ### Example Code:
