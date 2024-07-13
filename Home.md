@@ -3,3 +3,22 @@
 Welcome to VFormOOPAPI's Wiki!!, <br>
 We will show you how to use it
 </div>
+
+## What is this?
+- This is a menu virion created and developed by [VennDev](https://github.com/VennDev)
+- It is similar to `FormAPI` in that there are *3 types* of menus, which are:
+> - Normal Menu
+> - Custom Menu
+> - Modal Menu
+- And of course, each type will have different roles and uses, click on each type to learn how it operates!
+
+## Code in onEnable()
+```php
+...
+use venndev\vapm\VapmPMMP;
+
+public function onEnable() : void{
+ VapmPMMP::init();
+}
+```
+- Note: if you do not add `VapmPMMP::init()` to `onEnable()` then your chance of failure is up to _**99.99%**_
