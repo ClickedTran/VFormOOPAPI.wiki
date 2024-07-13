@@ -18,7 +18,7 @@ We will show you how to use it
 use venndev\vapm\VapmPMMP;
 
 public function onEnable() : void{
- VapmPMMP::init();
+ VapmPMMP::init($this);
 }
 ```
-- Note: if you do not add `VapmPMMP::init()` to `onEnable()` then your chance of failure is up to _**99.99%**_
+- Note: if you do not add `VapmPMMP::init($this)` to `onEnable()` then your chance of failure is up to _**99.99%**_
