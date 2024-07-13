@@ -7,9 +7,9 @@ We will show you how to use it
 ## What is this?
 - This is a menu virion created and developed by [VennDev](https://github.com/VennDev)
 - It is similar to `FormAPI` in that there are *3 types* of menus, which are:
-> - Normal Menu
-> - Custom Menu
-> - Modal Menu
+> - [Normal Menu](https://github.com/ClickedTran/VFormOOPAPI/wiki/Normal-Form)
+> - [Custom Menu](https://github.com/ClickedTran/VFormOOPAPI/wiki/Custom-Form)
+> - [Modal Menu](https://github.com/ClickedTran/VFormOOPAPI/wiki/Modal-Form)
 - And of course, each type will have different roles and uses, click on each type to learn how it operates!
 
 ## Code in onEnable()
