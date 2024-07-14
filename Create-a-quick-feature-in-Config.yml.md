@@ -60,6 +60,9 @@ class CustomForm.php {
        $yourFileName->addContent(new VDropDown(
         text: $configs["text"],
         options: $configs["option"]
+       ), function(Player $player, mixed $data) : void{
+         $player->sendMessage(str_replace(["{option}", $data, $configs["message"]));
+       });
      }
    }
    $yourFileName->sendForm();
