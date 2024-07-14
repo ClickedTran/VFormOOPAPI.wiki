@@ -44,7 +44,7 @@ use vennvdev\vformoopapi\attributes\custom\{
  VToggle
 };
 
-class CustomForm.php {
+class CustomForm {
   public function yourFunctionText(Player $player) : void{
    $yourFileName = YourFileName::getInstance($player);
    
