@@ -10,7 +10,7 @@ We will show you how to use it
 > - [Normal Menu](https://github.com/ClickedTran/VFormOOPAPI/wiki/Normal-Form)
 > - [Custom Menu](https://github.com/ClickedTran/VFormOOPAPI/wiki/Custom-Form)
 > - [Modal Menu](https://github.com/ClickedTran/VFormOOPAPI/wiki/Modal-Form)
-- And of course, each type will have different roles and uses, click on each type to learn how it operates!
+- And of course, each type will have different roles and uses, click on each type to learn how it operates or you can see [how to create custom menu at config](https://github.com/ClickedTran/VFormOOPAPI/wiki/Create-a-quick-feature-in-Config.yml)
 
 ## Code in onEnable()
 ```php
