@@ -19,6 +19,7 @@ final class YourClass extends Form{
   
   public function __construct(Player $player){
    parent::__construct($player);
+   $this->setContent("This is example for NormalForm"); //<-- This is the content at 'content' before the class
   }
 
   #[VButton(
