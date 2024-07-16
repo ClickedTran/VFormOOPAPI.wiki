@@ -37,7 +37,7 @@ final class PlaceForm extends Form
                 $this->setIndexContent(1, ["options" => $playersName]);
             }
         );
-        $this->setContent("This is an example for CustomForm");
+        $this->setContent("This is an example for CustomForm"); //<-- This is the content at 'content' before the class
     }
 
     #[VInput(
