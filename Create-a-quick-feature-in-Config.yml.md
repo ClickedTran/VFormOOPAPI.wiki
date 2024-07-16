@@ -18,6 +18,7 @@ final class YourFileName extends Form {
 
    public function __construct(Player $player){
      parent::__construct($player);
+     $this->setContent("This is an example for quickly creating menus in config.yml");
    }
 }
 ```
