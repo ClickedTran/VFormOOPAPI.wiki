@@ -23,3 +23,38 @@ public function onEnable() : void{
 ```
 - Note: if you do not add `VapmPMMP::init($this)` to `onEnable()` then your chance of failure is up to _**99.99%**_
 - In the latest version of VFormOOPAPI, you need to use `YourClass::getInstance($player)->send()` instead of `YourClass::send($player)`
+
+## Example
+### YourFile.php
+```php
+use pocketmine\utils\SingletonTrait;
+use venndev\vformoopapi\Form;
+use venndev\vformoopapi\utils\TypeForm;
+....
+
+#[VForm(
+  title: "Your Title",
+  type: TypeForm::NORMAL_FORM
+)]
+class YourFile extends Form{
+  use SingletonTrait;
+  public function __construct(Player $player){
+   parent::__construct($player);
+  }
+  //Your code in here...
+}
+```
+
+### YourCommandFile.php
+```php
+use YourFile;
+
+class YourCommandFile {
+  //Your code...
+  public function execute(CommandSender $sender, string $label, array $args){
+   if($sender instanceof Player){
+      YourFile::getInstance($player)->send();
+   }
+  }
+}
+```
