@@ -22,7 +22,7 @@ public function onEnable() : void{
 }
 ```
 - Note: if you do not add `VapmPMMP::init($this)` to `onEnable()` then your chance of failure is up to _**99.99%**_
-- In the latest version of VFormOOPAPI, you need to use `YourClass::getInstance($player)->send()` instead of `YourClass::send($player)`
+- In the latest version of VFormOOPAPI, you need to use `YourClass::getInstance($player)->sendForm()` instead of `YourClass::send($player)`
 
 ## Example
 ### YourFile.php
@@ -53,7 +53,7 @@ class YourCommandFile {
   //Your code...
   public function execute(CommandSender $sender, string $label, array $args){
    if($sender instanceof Player){
-      YourFile::getInstance($player)->send();
+      YourFile::getInstance($player)->sendForm();
    }
   }
 }
