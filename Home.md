@@ -27,7 +27,6 @@ public function onEnable() : void{
 ## Example
 ### YourFile.php
 ```php
-use pocketmine\utils\SingletonTrait;
 use venndev\vformoopapi\Form;
 use venndev\vformoopapi\utils\TypeForm;
 ....
